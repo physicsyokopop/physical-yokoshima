@@ -174,7 +174,7 @@ footer {
       </a>
     </h3>
     <p>MECHANICS / 力学</p>
-    <p><a href="解答・解説のURL">解答、解説</a> ←Click to View</p>
+    <p><a href="https://docs.google.com/document/d/1EmKT26eaQ_Gjmt4bHZoX_A4aEa0nD68rLH5VflvJN3M/edit?usp=drivesdk">解答、解説</a> ←Click to View</p>
   </div>
 
 
